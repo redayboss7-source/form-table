@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="">
+
+    <div class="text-center ">
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#formModal">
+            Open Form
+        </button>
+    </div>
+
+      
+    <div class="modal fade" id="formModal">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Bootstrap Form</h5>
+                    <button class="btn-close" data-bs-dismiss="modal">hhh</button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+
+                        
+                        <div class="">
+                            Name:<br>
+                            <input type="text" class="form-control"><br>
+                        </div>
+
+                        
+                        <div class="">
+                            Address:<br>
+                            <textarea class="form-control"></textarea><br>
+                        </div>
+
+                      
+                        <div class="">
+                            Email:<br>
+                            <input type="email" class="form-control"><br>
+                        </div>
+
+                        
+                        <div class="">
+                            Dropdown:<br>
+                            <select class="form-select"><br>
+                                <option>IT</option>
+                                <option>CSE</option>
+                                <option>EEE</option>
+                            </select>
+                        </div>
+
+                        
+                        <div class="">
+                            Gender:<br>
+                            <input type="radio" name="gender"> Male
+                            <input type="radio" name="gender"> Female
+                        </div>
+
+                        
+                        <div class="">
+                          skills:<br>
+                            <input type="checkbox"> HTML
+                            <input type="checkbox"> CSS
+                            <input type="checkbox"> Bootstrap
+                        </div>
+
+                       
+                        <div class="">
+                            File:<br>
+                            <input type="file" class="form-control"><br>
+                        </div>
+
+                      
+                        <div class="">
+                            Age:<br>
+                            <input type="number" class="form-control"><br>
+                        </div>
+
+                        
+                        <div class="text-center">
+                            <input type="submit" class="btn btn-success" value="Submit"><br>
+                            <input type="reset" class="btn btn-warning" value="Reset"><br>
+                            <button type="button" class="btn btn-danger">Delete</button><br>
+                        </div>
+
+                    </form>
+                </div>
+ 
+            </div>
+        </div>
+    </div>
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+
+</body>
+</html>
+
+</body>
+</html>
